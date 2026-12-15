@@ -1,0 +1,30 @@
+{
+  "title": "Chiradzulu Handpump Functionality Verification Survey",
+  "description": "<p>This dataset contains detailed field survey records of borehole and handpump functionality verification exercises conducted in Chiradzulu District, Malawi in February 2020.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/handpumpstatusdata/\">https://openwashdata.github.io/handpumpstatusdata/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "handpumps", "boreholes", "water point functionality", "water supply", "Malawi"],
+  "version": "1.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/handpumpstatusdata",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/handpumpstatusdata/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
