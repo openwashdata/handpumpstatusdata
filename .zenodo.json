@@ -10,7 +10,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "handpumps", "boreholes", "water point functionality", "water supply", "Malawi"],
-  "version": "1.0.1",
+  "version": "1.0.0",
   "communities": [
     {
       "identifier": "openwashdata"
