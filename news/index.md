@@ -1,6 +1,6 @@
 # Changelog
 
-## handpumpstatusdata 1.0.1
+## handpumpstatusdata (development version)
 
 - Metadata-only release: CITATION.cff and inst/CITATION carry the Zenodo
   concept DOI and declare the work as a dataset; DESCRIPTION gains
